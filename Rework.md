@@ -1,3 +1,5 @@
+Book started as passion writing pouring out nonstop. It's a mess. First stage is to heavily rework.
+
 Currently reworking chapter one.
 
 chapter by chapter rework:
