@@ -1,0 +1,1 @@
+Computer broke this past week hopefully will have it fixed soon. Have put off further editing for a bit and am engaging in some writing. Currently working chapter4.
