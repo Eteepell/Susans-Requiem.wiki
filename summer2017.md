@@ -1,1 +1,0 @@
-it's been slow for a few months now as life has invaded my time and rented space in my head. Planning to wrap up a few items within the next month which should free up some time to put some work in on Susan.
